@@ -1,0 +1,47 @@
+/* Todos los elementos de la pagina */
+*{
+  font-size: 18px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Todos los parrafos de la pagina */
+p{
+   color: rgb(100, 100, 233);
+ }
+
+/* Todos los párrafos contenidos en "primero" */
+#primero p
+{
+  color: rgb(184, 28, 142);
+}
+
+/* Todos los enlaces la pagina */
+a:link
+{
+   color: rgb(103, 167, 103);
+}
+a:visited
+{
+  color: rgb(14, 148, 14);
+}
+a:active
+{
+  color: yellow;
+}
+/* Los elementos "em" contenidos en "primero" */
+#primero em
+{
+  background-color: #f7f700;
+}
+
+/* Todos los elementos "em" de clase "especial" en toda la pagina */
+em.especial
+{
+  background-color: #e89bd1;
+}
+
+/* Elementos "span" contenidos en la clase normal */
+.normalspan
+{
+  font-weight: bold;
+}
